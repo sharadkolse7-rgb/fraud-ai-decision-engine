@@ -1,0 +1,8 @@
+feature,psi
+ensemble_score,0.0025
+velocity_1h,0.0002
+ip_risk,0.0357
+device_age_days,0.0094
+amount,0.0003
+merchant_risk,0.0003
+geo_mismatch,0.0

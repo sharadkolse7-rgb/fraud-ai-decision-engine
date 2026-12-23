@@ -1,0 +1,6 @@
+fraud_type,share_of_fraud_pct
+card_not_present,37.0
+bnpl_first_party,36.0
+velocity_burst,11.7
+account_takeover,8.8
+card_present_counterfeit,6.5

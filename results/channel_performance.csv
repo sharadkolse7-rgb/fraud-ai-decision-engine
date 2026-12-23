@@ -1,0 +1,5 @@
+channel,txns,fraud_rate_pct,pr_auc,alert_rate_pct,block_rate_pct
+bnpl_checkout,3868,2.07,0.2178,2.25,0.16
+card_not_present,6098,1.77,0.1838,1.64,0.15
+card_present,3617,0.41,0.1052,0.25,0.0
+wallet,2420,0.45,0.0922,0.7,0.0

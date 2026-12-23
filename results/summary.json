@@ -1,0 +1,91 @@
+{
+  "synthetic": true,
+  "transactions": 80000,
+  "fraud_rate_pct": 1.36,
+  "splits": {
+    "train": {
+      "txns": 48097,
+      "fraud_rate_pct": 1.32
+    },
+    "test": {
+      "txns": 15900,
+      "fraud_rate_pct": 1.5
+    },
+    "oot": {
+      "txns": 16003,
+      "fraud_rate_pct": 1.34
+    }
+  },
+  "methods_oot": {
+    "rules": {
+      "pr_auc": 0.1157,
+      "roc_auc": 0.7672,
+      "precision_at_1%": 0.2313,
+      "recall_at_1%": 0.1729,
+      "precision_at_2%": 0.1781,
+      "recall_at_2%": 0.2664,
+      "precision_at_5%": 0.1025,
+      "recall_at_5%": 0.3832,
+      "test_pr_auc": 0.0964
+    },
+    "logistic": {
+      "pr_auc": 0.1901,
+      "roc_auc": 0.8515,
+      "precision_at_1%": 0.3312,
+      "recall_at_1%": 0.2477,
+      "precision_at_2%": 0.2375,
+      "recall_at_2%": 0.3551,
+      "precision_at_5%": 0.13,
+      "recall_at_5%": 0.486,
+      "test_pr_auc": 0.1433
+    },
+    "gradient_boosting": {
+      "pr_auc": 0.1271,
+      "roc_auc": 0.8452,
+      "precision_at_1%": 0.1938,
+      "recall_at_1%": 0.1449,
+      "precision_at_2%": 0.1812,
+      "recall_at_2%": 0.271,
+      "precision_at_5%": 0.1288,
+      "recall_at_5%": 0.4813,
+      "test_pr_auc": 0.1262
+    },
+    "isolation_forest": {
+      "pr_auc": 0.0896,
+      "roc_auc": 0.7644,
+      "precision_at_1%": 0.2,
+      "recall_at_1%": 0.1495,
+      "precision_at_2%": 0.1375,
+      "recall_at_2%": 0.2056,
+      "precision_at_5%": 0.0887,
+      "recall_at_5%": 0.3318,
+      "test_pr_auc": 0.0623
+    },
+    "ensemble": {
+      "pr_auc": 0.1782,
+      "roc_auc": 0.8466,
+      "precision_at_1%": 0.3,
+      "recall_at_1%": 0.2243,
+      "precision_at_2%": 0.2313,
+      "recall_at_2%": 0.3458,
+      "precision_at_5%": 0.135,
+      "recall_at_5%": 0.5047,
+      "test_pr_auc": 0.1463
+    }
+  },
+  "recommended": "ensemble",
+  "thresholds": {
+    "step_up": 0.02,
+    "review": 0.12,
+    "block": 0.35
+  },
+  "oot_policy": {
+    "total_cost": 30682.0,
+    "approve_all_cost": 70585.0,
+    "cost_saved_pct": 56.5,
+    "alert_rate_pct": 1.33,
+    "false_decline_rate_pct": 0.051,
+    "fraud_caught_review_block_pct": 25.7
+  },
+  "score_psi_train_oot": 0.0025
+}

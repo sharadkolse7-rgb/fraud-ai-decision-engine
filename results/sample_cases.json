@@ -1,0 +1,45 @@
+[
+  {
+    "case": "fraud_caught",
+    "actual_fraud": 1,
+    "fraud_type": "velocity_burst",
+    "score": 0.7086,
+    "decision": "block",
+    "reason_codes": [
+      "high transaction velocity in the last hour",
+      "high transaction velocity in the last 24 hours",
+      "transaction geography does not match customer profile",
+      "high-risk merchant category",
+      "multiple recent declines"
+    ],
+    "analyst_summary": "Decision: block (fraud score 70.9%). Amount 100 via card not present at a gaming merchant. Velocity 9/hour, device age 79 days, IP risk 0.28, amount z-score 0.9 versus customer history. Risk drivers: high transaction velocity in the last hour; high transaction velocity in the last 24 hours; transaction geography does not match customer profile; high-risk merchant category. Recommended action: Block transaction and notify customer through a trusted channel.",
+    "explanation_method": "deterministic grounded template from reason codes; no LLM API called"
+  },
+  {
+    "case": "false_positive_review",
+    "actual_fraud": 0,
+    "fraud_type": "none",
+    "score": 0.3496,
+    "decision": "manual_review",
+    "reason_codes": [
+      "high transaction velocity in the last hour",
+      "high transaction velocity in the last 24 hours",
+      "high-risk merchant category",
+      "amount above this customer's usual spend"
+    ],
+    "analyst_summary": "Decision: manual review (fraud score 35.0%). Amount 521 via bnpl checkout at a crypto like merchant. Velocity 9/hour, device age 455 days, IP risk 0.31, amount z-score 1.7 versus customer history. Risk drivers: high transaction velocity in the last hour; high transaction velocity in the last 24 hours; high-risk merchant category; amount above this customer's usual spend. Recommended action: Hold and route to fraud analyst queue.",
+    "explanation_method": "deterministic grounded template from reason codes; no LLM API called"
+  },
+  {
+    "case": "missed_fraud",
+    "actual_fraud": 1,
+    "fraud_type": "card_not_present",
+    "score": 0.0199,
+    "decision": "approve",
+    "reason_codes": [
+      "high-risk merchant category"
+    ],
+    "analyst_summary": "Decision: approve (fraud score 2.0%). Amount 30 via card not present at a gaming merchant. Velocity 2/hour, device age 278 days, IP risk 0.20, amount z-score -0.7 versus customer history. Risk drivers: high-risk merchant category. Recommended action: Approve with no friction.",
+    "explanation_method": "deterministic grounded template from reason codes; no LLM API called"
+  }
+]
