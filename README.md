@@ -3,6 +3,9 @@
 By Sharad Kolse. Synthetic demonstration - no real customer, bank, card
 scheme or bureau data.
 
+**Live demo:** https://fraud-decision-engine-sharad.streamlit.app/
+**Portfolio:** https://sharadkolse7-rgb.github.io/
+
 ## Business problem
 
 A fintech approving card and BNPL transactions in real time has three
